@@ -146,9 +146,10 @@ translate untranslated ones (find them using ``make todo``)..
   devguide's `translation style guide
   <https://devguide.python.org/documentation/translations/translating/#translation-style-guide>`_.
 - **Never translate** code, Python keywords, built-in and module names,
-  file names, command-line options, anything in ``double backticks``,
-  or reST markup (roles such as ``:ref:`` and ``:func:``, and link
-  targets in ``<...>``).
+  parameter names (such as *encoding* and *mode*, which the English
+  text writes in italics), file names, command-line options, anything
+  in ``double backticks``, or reST markup (roles such as ``:ref:`` and
+  ``:func:``, and link targets in ``<...>``).
 - Keep every ``:ref:``, ``:term:``, ``:func:`` and other role from the
   English text, or Sphinx warns and the build fails. When the link text
   is translated, keep the target: ``:term:`इंटरैक्टिव <interactive>```.
