@@ -185,8 +185,6 @@ translate untranslated ones (find them using ``make todo``)..
       ``print()`` का
       ``list``\ ों
 
-- Put english words, if you have to use them, in *italics* (surrounded
-  by stars).
 - If you translate a link title, please translate the link too
   (typically if it's Wikipedia and the article has a translation). If
   no translation of the target exists, do not translate the
