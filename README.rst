@@ -141,16 +141,56 @@ keeping the documentation up to date (find them using ``make fuzzy``).
 You can also proofread already translated entries, and finally
 translate untranslated ones (find them using ``make todo``)..
 
-- Keep every ``:ref:``, ``:term:`` and other role, and never translate
-  its target: ``:term:`इंटरैक्टिव <interactive>```.
-- Use the terms and conventions in `GLOSSARY.md <GLOSSARY.md>`_.
+- Use the terms in the `Glossary`_ below. Propose new or changed terms
+  in an issue or a pull request before using them widely. See also the
+  devguide's `translation style guide
+  <https://devguide.python.org/documentation/translations/translating/#translation-style-guide>`_.
+- **Never translate** code, Python keywords, built-in and module names,
+  file names, command-line options, anything in ``double backticks``,
+  or reST markup (roles such as ``:ref:`` and ``:func:``, and link
+  targets in ``<...>``).
+- Keep every ``:ref:``, ``:term:``, ``:func:`` and other role from the
+  English text, or Sphinx warns and the build fails. When the link text
+  is translated, keep the target: ``:term:`इंटरैक्टिव <interactive>```.
+- **Technical terms** are transliterated into Devanagari (for example
+  *function* → फ़ंक्शन), because that is how Hindi-speaking programmers
+  say and search for them. Use a native Hindi word only when it is
+  already common in everyday writing (for example *example* → उदाहरण,
+  *value* → मान).
+- **Nukta:** write the English *f* and *z* sounds with a nukta (फ़ाइल,
+  फ़ंक्शन, डिफ़ॉल्ट), and use ऑ for the English *o* in *object*,
+  *module* (ऑब्जेक्ट, मॉड्यूल). Perso-Arabic loanwords always keep their
+  nukta too (ख़ुद, ख़ास, ख़ाली, बाक़ी, तरीक़ा, ग़लत, ग़ैर, क़दम, तारीख़,
+  फ़र्क़).
+- **Register:** polite आप form with -एँ / -इए imperatives (देखें,
+  कीजिए), never तुम or तू.
+- **Punctuation:** end sentences with the पूर्ण विराम (।). Other
+  punctuation (commas, brackets, quotes, colons) and digits stay as in
+  English (0–9).
+- **Proper names** of products and projects (GitHub, Sphinx, Discourse)
+  stay in Latin script. The language name in running text is पायथन.
+- **Labels in other tools' interfaces** that the reader sees in English
+  (GitHub buttons such as "New issue") stay in English inside quotes.
+- **Plurals and cases** of transliterated words take Hindi endings
+  (फ़ंक्शनों में, ऑब्जेक्टों की), never the English -s (फ़ंक्शन्स).
+- **Code samples and terminal output** (entries that are only code, a
+  shell session or program output) are copied into ``msgstr``
+  unchanged, so readers see exactly what Python prints.
+- **Suffixes next to markup:** reST ignores a role or literal whose
+  closing mark is directly followed by a letter, so put a space before a
+  postposition, or, if a suffix must be attached, add an escaped space
+  (a backslash and a space, written ``\\`` and a space inside the raw
+  ``.po`` string)::
+
+      ``print()`` का
+      ``list``\ ों
+
 - Put english words, if you have to use them, in *italics* (surrounded
   by stars).
 - If you translate a link title, please translate the link too
   (typically if it's Wikipedia and the article has a translation). If
   no translation of the target exists, do not translate the
   title.
-
 
 Where to get help
 ~~~~~~~~~~~~~~~~~
